@@ -11,7 +11,7 @@ Our approach ensures transparency, accountability, and resilience across complex
 
 Contracts define performance, risk allocation, and accountability. J3K Technologies helps enterprises maintain control through:
 
-- **Data center contract compliance solutions** to track obligations, penalties, and deliverables  
+- **[Data center contract compliance solutions](https://www.j3ktech.com/location/decatur/data-center-services-near-me-in-decatur/)** to track obligations, penalties, and deliverables  
 - Support from **expert data center contract negotiators** during onboarding, renewals, and renegotiations  
 - Continuous contract performance validation aligned with operational metrics  
 - Gap analysis to identify compliance risks and commercial exposure  
@@ -39,7 +39,7 @@ This ensures enterprises select the right vendors under transparent and defensib
 
 Strong onboarding and continuous oversight reduce operational and compliance risks. J3K Technologies provides:
 
-- **Data center vendor onboarding services** with standardized governance frameworks  
+- **[Data center vendor onboarding services](https://www.j3ktech.com/location/atlanta/data-center-services-near-me-in-atlanta/)** with standardized governance frameworks  
 - **Data center performance risk assessment** to identify service, financial, and operational risks  
 - Validation of vendor capabilities against contractual and SLA requirements  
 - Ongoing performance reviews and risk scoring  
